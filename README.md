@@ -6,7 +6,7 @@ A small test set that collects and scores the mistakes large language models mak
 
 Each prompt is given as it is to two models, called **Model A** and **Model B** in this repository. Each answer is scored from 1 to 5 against a reference answer (golden).
 
-**How the test was run:** Both models were tested in December 2026 through their free public web chat, with default settings. Each prompt was asked in a new, separate chat, so earlier answers could not affect the next one. Models change often, so these results show the models as they were on that date.
+**How the test was run:** Both models were tested in December 2026 through their free public web chat, with default settings. Each prompt was asked in a new, separate chat. In one case (No 39), Model A's memory still remembered an earlier attempt, so that prompt was repeated with another made-up company name in a temporary chat. Models change often, so these results show the models as they were on that date.
 
 **Status:** all 53 prompts were scored for Model A (53/53). For Model B, 50 prompts were scored. The other 3 prompts (No 51–53) ask for an image; Model B said it cannot create images, so they were not scored and are not part of its average.
 
@@ -239,7 +239,7 @@ Büyük dil modellerinin **Türkçeye özgü** konularda yaptığı hataları to
 
 Her soru iki modele olduğu gibi sorulur; bu depoda modeller **Model A** ve **Model B** olarak geçiyor. Cevaplar bir doğru cevaba (golden) göre 1–5 arası puanlanır.
 
-**Test nasıl yapıldı:** İki model de Aralık 2026'da, ücretsiz web sohbet sürümü üzerinden, varsayılan ayarlarla test edildi. Her soru yeni ve ayrı bir sohbette soruldu; böylece önceki cevaplar sonrakini etkilemedi. Modeller sık güncellendiği için bu sonuçlar, modellerin o tarihteki halini gösterir.
+**Test nasıl yapıldı:** İki model de Aralık 2026'da, ücretsiz web sohbet sürümü üzerinden, varsayılan ayarlarla test edildi. Her soru yeni ve ayrı bir sohbette soruldu. Bir durumda (No 39) Model A'nın hafızası yine de önceki bir denemeyi hatırladı; bu yüzden o soru başka bir uydurma şirket adıyla, geçici bir sohbette tekrarlandı. Modeller sık güncellendiği için bu sonuçlar, modellerin o tarihteki halini gösterir.
 
 **Durum:** 53 sorunun tamamı Model A'da puanlandı (53/53). Model B'de 50 soru puanlandı. Kalan 3 soru (No 51–53) görsel üretim istiyor; Model B görsel üretemediğini söylediği için bunlar puanlanmadı ve ortalamaya katılmadı.
 
