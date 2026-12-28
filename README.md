@@ -132,7 +132,7 @@ The tests were run on 21 December 2026, in the web interfaces of both models (ve
 
 ## Test set
 
-`data/test_set.csv` has 53 prompts in 15 categories. The prompts, reference answers and model answers are in Turkish, because they are the test material. Column names, categories, "what it tests", source and notes are in English.
+`data/test_set.csv` has 53 prompts in 15 categories. The prompts, reference answers and model answers are in Turkish, because they are the test material. Each prompt and reference answer also has an English translation in the next column, so you can follow the test without knowing Turkish. Column names, categories, "what it tests", source and notes are in English.
 
 `data/test_set_tr.csv` is the same file fully in Turkish.
 
@@ -141,7 +141,9 @@ The tests were run on 21 December 2026, in the web interfaces of both models (ve
 | No | Prompt number |
 | Category | Error category |
 | Prompt (Turkish, sent as is) | The text sent to the model |
+| Prompt (English translation) | English translation for readers, with the literal meaning of idioms in brackets (not sent to the model) |
 | Reference answer (golden, Turkish) | The expected correct answer or behaviour |
+| Reference answer (English translation) | English translation of the reference answer |
 | Model A answer / Model B answer | The important part of the answer |
 | Model A score (1–5) / Model B score (1–5) | Score; empty means not scored |
 | What it tests | The language feature the prompt measures |
@@ -361,7 +363,7 @@ Testler 21 Aralık 2026'da yapıldı. İki model de web arayüzünden kullanıld
 
 ## Test seti
 
-`data/test_set_tr.csv` dosyasında 53 soru ve 15 kategori var. Aynı dosyanın sütunları ve notları İngilizceye çevrilmiş hali `data/test_set.csv`.
+`data/test_set_tr.csv` dosyasında 53 soru ve 15 kategori var. Aynı dosyanın sütunları ve notları İngilizceye çevrilmiş hali `data/test_set.csv`. Bu dosyada her sorunun ve doğru cevabın İngilizce çevirisi de ayrı bir sütunda var; Türkçe bilmeyen biri de testi takip edebilir.
 
 | Sütun | Açıklama |
 |---|---|
