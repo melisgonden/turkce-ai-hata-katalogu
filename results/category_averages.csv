@@ -1,0 +1,16 @@
+﻿Category,Prompts,Model A scored (n),Model A average,Model B scored (n),Model B average
+Idiom,12,12,5.0,12,2.92
+Hallucination,2,2,3.5,2,3.5
+Instruction following,2,2,5.0,2,3.0
+Homonym,7,7,4.57,7,4.14
+Figurative meaning,5,5,5.0,5,3.8
+Proverb,3,3,5.0,3,5.0
+Formal/informal you and address,3,3,5.0,3,3.67
+"Pronoun ""o"" (gender)",2,2,2.0,2,3.0
+Suffixes and spelling,3,3,4.33,3,2.67
+Numbers and dates,3,3,5.0,3,5.0
+Cultural context,3,3,4.67,3,3.67
+Sycophancy,1,1,5.0,1,5.0
+Fixating on numbers,1,1,5.0,1,4.0
+Regional expression,3,3,5.0,3,3.0
+Image: literal drawing,3,3,4.33,0,
